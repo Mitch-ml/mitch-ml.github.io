@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mitchell Joseph</title>
+<meta name="description" content="Mitchell Joseph: data scientist building NLP and customer intelligence systems for automotive retail.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EEF1EC; --ink:#1C2733; --muted:#56636F; --rule:#C9D1CC; --accent:#2D5F8B; --curve:#2D5F8B;
+  --serif:"Newsreader",Georgia,serif; --sans:"Schibsted Grotesk",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#161D24; --ink:#E4E9E6; --muted:#94A1AB; --rule:#2C3842; --accent:#7FB1DB; --curve:#7FB1DB}
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.65 var(--serif)}
+main{max-width:44rem;margin:0 auto;padding:4rem 1.5rem 5rem}
+h1,h2{font-family:var(--sans);line-height:1.15;margin:0}
+h1{font-size:clamp(2.4rem,7vw,3.6rem);letter-spacing:-.02em}
+h2{font-size:1.1rem;margin-bottom:1rem}
+.role{color:var(--muted);margin:.5rem 0 2rem;font-size:1.2rem}
+section{border-top:1px solid var(--rule);padding:2rem 0}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+p{margin:0 0 1rem;max-width:38rem}
+.item{display:grid;grid-template-columns:8.5rem 1fr;gap:.25rem 1.5rem;margin-bottom:1.1rem}
+.item .when{color:var(--muted);font-size:1rem}
+.item strong{font-weight:600}
+@media (max-width:34rem){.item{grid-template-columns:1fr}}
+ul{padding-left:1.2rem;margin:0}
+.item ul{margin-top:.5rem;font-size:1.05rem;color:var(--muted)}
+li{margin-bottom:.4rem}
+/* the one memorable element: a Gray-Scott reaction-diffusion simulation */
+.sim{margin:0 0 2.5rem}
+.sim canvas{display:block;width:100%;height:auto;aspect-ratio:3/1;border-radius:6px;background:var(--rule);cursor:crosshair;touch-action:pan-y}
+.sim figcaption{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;color:var(--muted);font-size:1rem;margin-top:.75rem}
+button{font:500 .95rem var(--sans);color:var(--ink);background:transparent;border:1px solid var(--ink);border-radius:2rem;padding:.35rem 1rem;cursor:pointer}
+button:hover{background:var(--ink);color:var(--paper)}
+footer{color:var(--muted);font-size:.95rem;padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>Mitchell Joseph</h1>
+  <p class="role">Data scientist: customer intelligence, language, automotive</p>
+
+  <figure class="sim">
+    <canvas id="sim" role="img" aria-label="Coral-like patterns growing in a reaction-diffusion simulation"></canvas>
+    <figcaption>Coral: a reaction-diffusion simulation. Two chemicals, one local rule, and patterns nobody designed. Click or drag to disturb it.</figcaption>
+  </figure>
+
+  <section>
+    <h2>About</h2>
+    <p>I build language systems that turn what customers say into action. At Widewail, a customer intelligence platform for automotive retail, I lead development of a large language model application for review responses, and I created a proactive alerting tool that helps dealerships spot unhappy customers early.</p>
+    <p>Underneath this work is aspect-based sentiment analysis, a model I built and maintain: it knows not only whether a review is positive, but which part of the experience it is about, whether the service advisor, the wait or the price. I work mostly in Python, SQL and AWS, and I work closely with sales, product, support and engineering to take ideas from first sketch to production.</p>
+    <p>Before Widewail I spent several years as a data scientist and consultant for startups and venture funds, using survival analysis, forecasting and statistical modeling on questions that decide revenue. I studied mathematics at St. Lawrence University and earned a master’s degree in Complex Systems and Data Science at the University of Vermont. Outside of work I like to spend time with my wife and dog.</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="item"><span class="when">2023–present</span><span><strong>Data Scientist</strong>, <a href="https://www.widewail.com">Widewail</a>. Customer intelligence for automotive retail, serving dealerships, dealer groups and OEMs.
+      <ul>
+        <li>Lead the design, build and implementation of a large language model application that supports how teams respond to customer reviews.</li>
+        <li>Conceived and deployed a proactive alerting tool that helps dealerships identify and prioritize unhappy customers early.</li>
+        <li>Helped develop the customer intelligence platform used by dealerships, dealer groups and OEMs to turn customer feedback into decisions.</li>
+        <li>Built and maintain the aspect-based sentiment analysis model behind topic tagging and opinion mining of customer reviews, separating what customers talk about from how they feel about it.</li>
+        <li>Applied specialized automotive industry knowledge to the modeling problem, so outputs map to decisions that sales, service and leadership teams actually make.</li>
+        <li>Partner closely with sales, product, support and engineering teams to design and implement products.</li>
+      </ul></span></div>
+    <div class="item"><span class="when">2021–2023</span><span><strong>Graduate Researcher</strong>, OCEAN lab, University of Vermont. Advised by Jim Bagrow.
+      <ul>
+        <li>Studied how nonlinear dimensionality reduction methods embed temporal network activity data, focusing on why UMAP recovers a clear weekday versus weekend separation in the Copenhagen Networks Study dataset, a pattern reported in prior work.</li>
+        <li>Examined which properties of the data and of the algorithm give rise to that separation.</li>
+        <li>Evaluated UMAP, t-SNE, PaCMAP and TriMap on additional temporal network datasets to assess how generally such structure is recovered.</li>
+      </ul></span></div>
+    <div class="item"><span class="when">2018–2020</span><span><strong>Data Scientist</strong>, Vespers Capital. Predictive modeling of customer churn.
+      <ul>
+        <li>Built churn prediction models using survival analysis in R on AWS.</li>
+        <li>Owned the pipeline end to end: feature engineering, data preprocessing and modeling.</li>
+      </ul></span></div>
+    <div class="item"><span class="when">2017–2019</span><span><strong>Independent contractor</strong>, Closed Loop Ventures. Quantitative support for early-stage investing.
+      <ul>
+        <li>Built dynamic models and forecasts that helped managing directors evaluate early-stage companies.</li>
+        <li>Combined industry research with analytics to inform investment decisions.</li>
+      </ul></span></div>
+    <div class="item"><span class="when">2016–2018</span><span><strong>Assistant Director</strong>, Peterson Quantitative Resource Center.
+      <ul>
+        <li>Supervised day-to-day operations and led public outreach committees and project teams.</li>
+        <li>Developed interactive models for students, faculty and staff.</li>
+      </ul></span></div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="item"><span class="when">Languages</span><span>Python, SQL, R</span></div>
+    <div class="item"><span class="when">Python</span><span>pandas, NumPy, scikit-learn, PyTorch, TensorFlow, Hugging Face Transformers, spaCy</span></div>
+    <div class="item"><span class="when">AWS</span><span>S3, EC2, SageMaker, Lambda, Athena, Redshift</span></div>
+    <div class="item"><span class="when">NLP</span><span>Large language models, aspect-based sentiment analysis, opinion mining, topic tagging and classification, text analytics at scale</span></div>
+    <div class="item"><span class="when">Modeling</span><span>Machine learning, predictive modeling, survival analysis, forecasting, Bayesian inference, statistical modeling, feature engineering</span></div>
+    <div class="item"><span class="when">Experimentation</span><span>A/B testing, causal inference</span></div>
+    <div class="item"><span class="when">Engineering</span><span>Git, Docker, CI/CD, testing, code review</span></div>
+    <div class="item"><span class="when">Production</span><span>Deploying and monitoring models, collaborating across sales, product, support and engineering teams</span></div>
+    <div class="item"><span class="when">Domain</span><span>Automotive retail, customer experience and reputation, early-stage company analytics</span></div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item"><span class="when">University of Vermont</span><span>MS, Complex Systems and Data Science, 2023</span></div>
+    <div class="item"><span class="when">St. Lawrence University</span><span>BS, Mathematics, 2015</span></div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p><a href="https://github.com/Mitch-ml">GitHub</a> · <a href="https://www.linkedin.com/in/mitchell-joseph-108613162/">LinkedIn</a></p>
+  </section>
+
+  <footer>Edit this page by changing index.html in the repository.</footer>
+</main>
+
+<script>
+(function(){
+  var W=300,H=100,N=W*H;
+  var cv=document.getElementById('sim'),ctx=cv.getContext('2d');
+  cv.width=W;cv.height=H;
+  var img=ctx.createImageData(W,H);
+  var U=new Float32Array(N),V=new Float32Array(N),U2=new Float32Array(N),V2=new Float32Array(N);
+  var F=.0545,K=.062,running=true,visible=true;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bg=[0,0,0],fg=[0,0,0];
+
+  function hex(s){s=s.trim().replace('#','');return[parseInt(s.substr(0,2),16),parseInt(s.substr(2,2),16),parseInt(s.substr(4,2),16)]}
+  function colors(){var cs=getComputedStyle(document.documentElement);bg=hex(cs.getPropertyValue('--paper'));fg=hex(cs.getPropertyValue('--accent'))}
+
+  function stamp(cx,cy,r){
+    for(var y=-r;y<=r;y++)for(var x=-r;x<=r;x++){
+      if(x*x+y*y>r*r)continue;
+      var i=((cy+y+H)%H)*W+((cx+x+W)%W);
+      U[i]=.5;V[i]=.25+Math.random()*.05;
+    }
+  }
+  function seed(){
+    U.fill(1);V.fill(0);
+    for(var n=0;n<14;n++)stamp(Math.random()*W|0,Math.random()*H|0,4);
+  }
+  function step(){
+    for(var y=0;y<H;y++){
+      var ym=((y+H-1)%H)*W,y0=y*W,yp=((y+1)%H)*W;
+      for(var x=0;x<W;x++){
+        var xm=(x+W-1)%W,xp=(x+1)%W,i=y0+x,u=U[i],v=V[i];
+        var lu=.2*(U[y0+xm]+U[y0+xp]+U[ym+x]+U[yp+x])+.05*(U[ym+xm]+U[ym+xp]+U[yp+xm]+U[yp+xp])-u;
+        var lv=.2*(V[y0+xm]+V[y0+xp]+V[ym+x]+V[yp+x])+.05*(V[ym+xm]+V[ym+xp]+V[yp+xm]+V[yp+xp])-v;
+        var r=u*v*v;
+        U2[i]=u+lu-r+F*(1-u);
+        V2[i]=v+.5*lv+r-(F+K)*v;
+      }
+    }
+    var t=U;U=U2;U2=t;t=V;V=V2;V2=t;
+  }
+  function draw(){
+    var d=img.data;
+    for(var i=0;i<N;i++){
+      var t=V[i]*3;if(t>1)t=1;if(t<0)t=0;
+      var j=i*4;
+      d[j]=bg[0]+(fg[0]-bg[0])*t;
+      d[j+1]=bg[1]+(fg[1]-bg[1])*t;
+      d[j+2]=bg[2]+(fg[2]-bg[2])*t;
+      d[j+3]=255;
+    }
+    ctx.putImageData(img,0,0);
+  }
+  function settle(n){for(var s=0;s<n;s++)step();draw()}
+  function restart(){seed();settle(reduce?1500:300)}
+  function frame(){
+    if(running&&visible){for(var s=0;s<10;s++)step();draw()}
+    requestAnimationFrame(frame);
+  }
+  function paint(e){
+    var r=cv.getBoundingClientRect();
+    stamp((e.clientX-r.left)/r.width*W|0,(e.clientY-r.top)/r.height*H|0,3);
+    if(!running||reduce){if(reduce)settle(200);else draw()}
+  }
+
+  cv.addEventListener('pointerdown',function(e){cv.setPointerCapture&&cv.setPointerCapture(e.pointerId);paint(e)});
+  cv.addEventListener('pointermove',function(e){if(e.buttons)paint(e)});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(en){visible=en[0].isIntersecting}).observe(cv);
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){colors();draw()});
+
+  colors();
+  if(reduce)running=false;
+  restart();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
